@@ -13,10 +13,16 @@ struct ContentView: View {
     
     var body: some View {
         NavigationSplitView {
-            List(NavigationItem.allCases, id: \.self, selection: $selectedItem) { item in
-                NavigationLink(value: item) {
-                    Label(item.localizedTitle, systemImage: item.icon)
-                        .font(.system(size: 15, weight: .medium, design: .rounded))
+            List(selection: $selectedItem) {
+                ForEach(NavigationSection.allCases, id: \.self) { section in
+                    Section(header: Text(section.localizedTitle).fontWeight(.semibold)) {
+                        ForEach(NavigationItem.allCases.filter { $0.section == section }, id: \.self) { item in
+                            NavigationLink(value: item) {
+                                Label(item.localizedTitle, systemImage: item.icon)
+                                    .font(.system(size: 15, weight: .medium, design: .rounded))
+                            }
+                        }
+                    }
                 }
             }
             .navigationTitle(LocalizedStringKey("OpenMacClean"))
@@ -31,12 +37,30 @@ struct ContentView: View {
                     switch selectedItem {
                     case .fastCleanup:
                         FastCleanupView()
+                    case .mailAttachments:
+                        PlaceholderView(title: "Mail Attachments", icon: "paperclip", color: .blue)
                     case .duplicates:
                         DuplicatesView()
-                    case .uninstaller:
-                        UninstallerView()
+                    case .largeOldFiles:
+                        PlaceholderView(title: "Large & Old Files", icon: "hourglass", color: .orange)
+                    case .archiveFiles:
+                        PlaceholderView(title: "Archive Files", icon: "doc.zipper", color: .gray)
+                    case .movieFiles:
+                        PlaceholderView(title: "Movie Files", icon: "film", color: .purple)
+                    case .audioFiles:
+                        PlaceholderView(title: "Audio Files", icon: "music.note", color: .pink)
+                    case .pdfFiles:
+                        PlaceholderView(title: "PDF Files", icon: "doc.text.fill", color: .red)
+                    case .pkgDmgFiles:
+                        PlaceholderView(title: "PKG & DMG Files", icon: "shippingbox.fill", color: .brown)
                     case .monitor:
                         MonitorView()
+                    case .uninstaller:
+                        UninstallerView()
+                    case .privacy:
+                        PlaceholderView(title: "Privacy", icon: "hand.raised.fill", color: .teal)
+                    case .extensions:
+                        PlaceholderView(title: "Extensions", icon: "puzzlepiece.extension.fill", color: .yellow)
                     case .settings:
                         SettingsView()
                     case .none:

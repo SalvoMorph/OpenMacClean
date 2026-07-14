@@ -1,0 +1,199 @@
+{
+  "" : {
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacClean-primary.dia",
+    "emit-module-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacClean-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacClean-primary-emit-module.dia",
+    "pch" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacClean-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacClean-primary.swiftdeps"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/DerivedSources/GeneratedStringSymbols_Localizable.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/Backend/DuplicatesEngine.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesEngine.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesEngine.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesEngine.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesEngine.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesEngine.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesEngine.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesEngine.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesEngine~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/Backend/FastCleanupEngine.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupEngine.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupEngine.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupEngine.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupEngine.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupEngine.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupEngine.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupEngine.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupEngine~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/Backend/FileScannerEngine.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FileScannerEngine.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FileScannerEngine.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FileScannerEngine.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FileScannerEngine.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FileScannerEngine.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FileScannerEngine.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FileScannerEngine.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FileScannerEngine~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/Backend/PermissionsManager.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PermissionsManager.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PermissionsManager.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PermissionsManager.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PermissionsManager.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PermissionsManager.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PermissionsManager.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PermissionsManager.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PermissionsManager~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/Backend/Safeguard.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/Safeguard.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/Safeguard.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/Safeguard.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/Safeguard.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/Safeguard.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/Safeguard.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/Safeguard.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/Safeguard~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/Backend/SystemMonitor.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SystemMonitor.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SystemMonitor.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SystemMonitor.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SystemMonitor.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SystemMonitor.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SystemMonitor.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SystemMonitor.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SystemMonitor~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/Backend/UninstallerEngine.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerEngine.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerEngine.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerEngine.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerEngine.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerEngine.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerEngine.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerEngine.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerEngine~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/ContentView.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/DuplicateModels.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicateModels.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicateModels.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicateModels.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicateModels.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicateModels.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicateModels.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicateModels.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicateModels~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/DuplicatesView.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesView.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesView.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesView.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesView.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesView.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesView.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesView.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/DuplicatesView~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/FastCleanupView.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupView.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupView.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupView.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupView.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupView.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupView.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupView.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/FastCleanupView~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/MonitorView.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/MonitorView.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/MonitorView.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/MonitorView.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/MonitorView.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/MonitorView.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/MonitorView.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/MonitorView.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/MonitorView~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/NavigationItem.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/NavigationItem.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/NavigationItem.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/NavigationItem.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/NavigationItem.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/NavigationItem.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/NavigationItem.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/NavigationItem.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/NavigationItem~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/OpenMacCleanApp.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacCleanApp.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacCleanApp.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacCleanApp.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacCleanApp.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacCleanApp.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacCleanApp.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacCleanApp.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/OpenMacCleanApp~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/PlaceholderView.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PlaceholderView.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PlaceholderView.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PlaceholderView.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PlaceholderView.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PlaceholderView.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PlaceholderView.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PlaceholderView.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/PlaceholderView~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/SettingsView.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  },
+  "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/OpenMacClean/UninstallerView.swift" : {
+    "const-values" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerView.swiftconstvalues",
+    "dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerView.d",
+    "diagnostics" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerView.dia",
+    "index-unit-output-path" : "/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerView.o",
+    "llvm-bc" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerView.bc",
+    "object" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerView.o",
+    "swift-dependencies" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerView.swiftdeps",
+    "swiftmodule" : "/Users/salvatorecattano/GitHub/OpenMacClean/OpenMacClean/.derivedData/Build/Intermediates.noindex/OpenMacClean.build/Debug/OpenMacClean.build/Objects-normal/arm64/UninstallerView~partial.swiftmodule"
+  }
+}
