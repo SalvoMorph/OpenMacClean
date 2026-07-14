@@ -30,11 +30,11 @@ struct ContentView: View {
                 Group {
                     switch selectedItem {
                     case .fastCleanup:
-                        PlaceholderView(title: "Fast Cleanup", icon: "sparkles", color: .purple)
+                        FastCleanupView()
                     case .duplicates:
-                        PlaceholderView(title: "Duplicates", icon: "doc.on.doc.fill", color: .orange)
+                        DuplicatesView()
                     case .uninstaller:
-                        PlaceholderView(title: "Uninstaller", icon: "trash.fill", color: .red)
+                        UninstallerView()
                     case .monitor:
                         MonitorView()
                     case .settings:
