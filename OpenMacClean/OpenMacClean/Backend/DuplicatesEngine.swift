@@ -5,7 +5,7 @@ actor DuplicatesEngine {
     
     // Implement a two-pass duplicate finder algorithm. First, group files by size. Then, for files with identical sizes, compute their SHA256 hash using `CryptoKit` to confirm they are duplicates.
     
-    func findDuplicates(in directory: URL) async throws -> [[URL]] {
+    func findDuplicates(in directory: URL) async throws -> [DuplicateGroup] {
         let scanner = FileScannerEngine()
         let files = try await scanner.scanDirectory(at: directory)
         
@@ -21,7 +21,7 @@ actor DuplicatesEngine {
         }
         
         // Pass 2: Hash files with identical sizes
-        var duplicates: [[URL]] = []
+        var duplicateGroups: [DuplicateGroup] = []
         
         for (_, urls) in sizeDict where urls.count > 1 {
             var hashDict: [String: [URL]] = [:]
@@ -34,11 +34,41 @@ actor DuplicatesEngine {
             }
             
             for (_, dupUrls) in hashDict where dupUrls.count > 1 {
-                duplicates.append(dupUrls)
+                var duplicateFiles: [DuplicateFile] = []
+                for dupUrl in dupUrls {
+                    if let attrs = try? FileManager.default.attributesOfItem(atPath: dupUrl.path),
+                       let size = attrs[.size] as? Int64,
+                       let creationDate = attrs[.creationDate] as? Date,
+                       let modificationDate = attrs[.modificationDate] as? Date {
+                        
+                        let duplicateFile = DuplicateFile(
+                            url: dupUrl,
+                            size: size,
+                            creationDate: creationDate,
+                            modificationDate: modificationDate
+                        )
+                        duplicateFiles.append(duplicateFile)
+                    } else {
+                        // Fallback if attributes fail (unlikely)
+                        let duplicateFile = DuplicateFile(
+                            url: dupUrl,
+                            size: 0,
+                            creationDate: Date(),
+                            modificationDate: Date()
+                        )
+                        duplicateFiles.append(duplicateFile)
+                    }
+                }
+                
+                // Sort files by creation date (oldest first) so there's a deterministic order
+                duplicateFiles.sort { $0.creationDate < $1.creationDate }
+                
+                let group = DuplicateGroup(files: duplicateFiles)
+                duplicateGroups.append(group)
             }
         }
         
-        return duplicates
+        return duplicateGroups
     }
     
     private func computeSHA256(for url: URL) throws -> String {
